@@ -1,5 +1,5 @@
 Main OS (0.86):
-* Versions: <https://wink-hub-images.s3.amazonaws.com/00.01/upgrade_00.01.txt>
+* Versions: [/00.01/upgrade_00.01.txt](https://wink-hub-images.s3.amazonaws.com/00.01/upgrade_00.01.txt)
 * Root FS (v0.86): <https://wink-hub-images.s3.amazonaws.com/00.01/app-rootfs.ubi>
 * Root Kernel (v0.01): <https://wink-hub-images.s3.amazonaws.com/00.01/app-uImage>
 * Updater FS (v0.08): <https://wink-hub-images.s3.amazonaws.com/00.01/updater-rootfs.ubi>
