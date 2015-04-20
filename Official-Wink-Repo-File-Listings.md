@@ -30,13 +30,13 @@
 * Updater Kernel (v?.??): [/prodtest/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/prodtest/updater-uImage)
 
 ##### StageTest?: [/stagetest/upgrade_stagetest.txt](https://wink-hub-images.s3.amazonaws.com/stagetest/upgrade_stagetest.txt)
-wink-hub-images.s3.amazonaws.com/stagetest/app-rootfs.ubi
-wink-hub-images.s3.amazonaws.com/stagetest/app-uImage
-wink-hub-images.s3.amazonaws.com/stagetest/updater-rootfs.ubi
-wink-hub-images.s3.amazonaws.com/stagetest/updater-uImage
+* Root FS (v?.??): [/stagetest/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/stagetest/app-rootfs.ubi)
+* Root Kernel (v?.??): [/stagetest/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/stagetest/app-uImage)
+* Updater FS (v?.??): [/stagetest/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/stagetest/updater-rootfs.ubi)
+* Updater Kernel (v?.??): [/stagetest/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/stagetest/updater-uImage)
 
 ##### Upgrade-Test?: [/upgrade-test/upgrade_upgrade-test.txt](https://wink-hub-images.s3.amazonaws.com/upgrade-test/upgrade_upgrade-test.txt)
-wink-hub-images.s3.amazonaws.com/upgrade-test/app-rootfs.ubi
-wink-hub-images.s3.amazonaws.com/upgrade-test/app-uImage
-wink-hub-images.s3.amazonaws.com/upgrade-test/updater-rootfs.ubi
-wink-hub-images.s3.amazonaws.com/upgrade-test/updater-uImage
+* Root FS (v0.01): [/upgrade-test/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/upgrade-test/app-rootfs.ubi)
+* Root Kernel (v0.01): [/upgrade-test/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/upgrade-test/app-uImage)
+* Updater FS (v0.01): [/upgrade-test/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/upgrade-test/updater-rootfs.ubi)
+* Updater Kernel (v0.01): [/upgrade-test/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/upgrade-test/updater-uImage)
