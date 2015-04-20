@@ -1,9 +1,9 @@
 Main OS (0.86):
 * Versions: <https://wink-hub-images.s3.amazonaws.com/00.01/upgrade_00.01.txt>
 * Root FS (v0.86): <https://wink-hub-images.s3.amazonaws.com/00.01/app-rootfs.ubi>
-* Root Kernel: <https://wink-hub-images.s3.amazonaws.com/00.01/app-uImage>
-* Updater FS: <https://wink-hub-images.s3.amazonaws.com/00.01/updater-rootfs.ubi>
-* Updater Kernel: <https://wink-hub-images.s3.amazonaws.com/00.01/00.01/updater-uImage>
+* Root Kernel (v0.01): <https://wink-hub-images.s3.amazonaws.com/00.01/app-uImage>
+* Updater FS (v0.08): <https://wink-hub-images.s3.amazonaws.com/00.01/updater-rootfs.ubi>
+* Updater Kernel (v0.01): <https://wink-hub-images.s3.amazonaws.com/00.01/00.01/updater-uImage>
 
 Beta Channel?:
 * Versions: <https://wink-hub-images.s3.amazonaws.com/beta/upgrade_beta.txt>
