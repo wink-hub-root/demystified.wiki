@@ -1,1 +1,8 @@
-Welcome to the Wink Demystified wiki!
+# Welcome to the Wink Demystified wiki!
+
+## Useful Links:
+[XDA-Developers Thread](http://forum.xda-developers.com/general/off-topic/wink-hub-root-t2969205/)
+[Reddit /r/winkhub](https://www.reddit.com/r/winkhub)
+[Rootwink.com Forums](http://rootwink.com)
+[Reddit /r/homeautomation](https://www.reddit.com/r/homeautomation)
+[Winkhubroot Wordpress](https://winkhubroot.wordpress.com/)
