@@ -1,4 +1,5 @@
 -credit- wpskier http://forum.xda-developers.com/showpost.php?p=57901821&postcount=64
+
 1. Mount the original image file from Wink on a linux system (use directions from the wordpress page). I used the .47 image, as that all I have downloaded from Wink
 2. Modify files from image as necessary to exploit (remove root password, enable ssh, add ssh keys, enable getty, modify host file, add backdoor php files, etc)
 3. Create ubi.ini file:
