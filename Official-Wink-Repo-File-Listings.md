@@ -11,9 +11,11 @@
 * Updater Kernel (v0.01): [/beta/updater-uImage](https://wink-hub-images.s3.amazonaws.com/beta/updater-uImage)
 * Unknown/Gone?: <https://wink-hub-images.s3.amazonaws.com/beta/upgrade_APRONbeta.txt>
 
-### Dev Channel?: [/development/upgrade_development.txt](https://wink-hub-images.s3.amazonaws.com/development/upgrade_development.txt)
-* Root FS: [/development/app-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/development/app-rootfs.ubi)
-* Root Kernel: [/development/app-uImage](https://wink-hub-images.s3.amazonaws.com/development/app-uImage)
+### Dev Channel? (0.56): [/development/upgrade_development.txt](https://wink-hub-images.s3.amazonaws.com/development/upgrade_development.txt)
+* Root FS (0.56): [/development/app-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/development/app-rootfs.ubi)
+* Root Kernel (0.01): [/development/app-uImage](https://wink-hub-images.s3.amazonaws.com/development/app-uImage)
+* Updater FS (v0.05): [/development/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/development/updater-rootfs.ubi)
+* Updater Kernel (v0.01): [/development/updater-uImage](https://wink-hub-images.s3.amazonaws.com/development/updater-uImage)
 
 ### Flex?: [/flex/upgrade_flex.txt](https://wink-hub-images.s3.amazonaws.com/flex/upgrade_flex.txt)
 * Root FS: [/flex/app-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/flex/app-rootfs.ubi)
