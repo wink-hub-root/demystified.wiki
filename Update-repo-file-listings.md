@@ -1,15 +1,17 @@
-wink-hub-images.s3.amazonaws.com/00.01/app-rootfs.ubi
-wink-hub-images.s3.amazonaws.com/00.01/app-uImage
-wink-hub-images.s3.amazonaws.com/00.01/updater-rootfs.ubi
-wink-hub-images.s3.amazonaws.com/00.01/00.01/updater-uImage
-wink-hub-images.s3.amazonaws.com/00.01/upgrade_00.01.txt
+Main OS:
+* Versions: <https://wink-hub-images.s3.amazonaws.com/00.01/upgrade_00.01.txt>
+* Root FS: <https://wink-hub-images.s3.amazonaws.com/00.01/app-rootfs.ubi>
+* Root Kernel: <https://wink-hub-images.s3.amazonaws.com/00.01/app-uImage>
+* Updater FS: <https://wink-hub-images.s3.amazonaws.com/00.01/updater-rootfs.ubi>
+* Updater Kernel: <https://wink-hub-images.s3.amazonaws.com/00.01/00.01/updater-uImage>
 
-wink-hub-images.s3.amazonaws.com/beta/app-rootfs.ubi
-wink-hub-images.s3.amazonaws.com/beta/app-uImage
-wink-hub-images.s3.amazonaws.com/beta/updater-rootfs.ubi
-wink-hub-images.s3.amazonaws.com/beta/updater-uImage
-wink-hub-images.s3.amazonaws.com/beta/upgrade_APRONbeta.txt
-wink-hub-images.s3.amazonaws.com/beta/upgrade_beta.txt
+Beta Channel?:
+* wink-hub-images.s3.amazonaws.com/beta/app-rootfs.ubi
+* wink-hub-images.s3.amazonaws.com/beta/app-uImage
+* wink-hub-images.s3.amazonaws.com/beta/updater-rootfs.ubi
+* wink-hub-images.s3.amazonaws.com/beta/updater-uImage
+* wink-hub-images.s3.amazonaws.com/beta/upgrade_APRONbeta.txt (gone?)
+* wink-hub-images.s3.amazonaws.com/beta/upgrade_beta.txt
 
 wink-hub-images.s3.amazonaws.com/development/app-rootfs.ubi
 wink-hub-images.s3.amazonaws.com/development/app-uImage
