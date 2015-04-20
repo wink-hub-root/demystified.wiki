@@ -4,12 +4,11 @@ Main OS (0.86): [/00.01/upgrade_00.01.txt](https://wink-hub-images.s3.amazonaws.
 * Updater FS (v0.08): [/00.01/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/00.01/updater_rootfs.ubi)
 * Updater Kernel (v0.01): [/00.01/updater-uImage](https://wink-hub-images.s3.amazonaws.com/00.01/00.01/updater-uImage)
 
-Beta Channel?:
-* Versions: <https://wink-hub-images.s3.amazonaws.com/beta/upgrade_beta.txt>
-* Root FS: <https://wink-hub-images.s3.amazonaws.com/beta/app-rootfs.ubi>
-* Root Kernel: <https://wink-hub-images.s3.amazonaws.com/beta/app-uImage>
-* Updater FS: <https://wink-hub-images.s3.amazonaws.com/beta/updater-rootfs.ubi>
-* Updater Kernel: <https://wink-hub-images.s3.amazonaws.com/beta/updater-uImage>
+Beta Channel? (0.82): [/beta/upgrade_beta.txt](https://wink-hub-images.s3.amazonaws.com/beta/upgrade_beta.txt)
+* Root FS (v0.82): [/beta/app-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/beta/app-rootfs.ubi)
+* Root Kernel (v0.01): [/beta/app-uImage](https://wink-hub-images.s3.amazonaws.com/beta/app-uImage)
+* Updater FS (v0.08): [/beta/updater-rootfs.ubi](https://wink-hub-images.s3.amazonaws.com/beta/updater-rootfs.ubi)
+* Updater Kernel (v0.01): [/beta/updater-uImage](https://wink-hub-images.s3.amazonaws.com/beta/updater-uImage)
 * Unknown/Gone?: <https://wink-hub-images.s3.amazonaws.com/beta/upgrade_APRONbeta.txt>
 
 Dev Channel?:
