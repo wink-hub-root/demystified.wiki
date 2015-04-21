@@ -9,3 +9,7 @@
 
 #### Official Wink Repo file listing:
 * (https://github.com/wink-hub-root/demystified/wiki/Official-Wink-Repo-File-Listings)
+
+#### Root any FW version 
+(Hardware hack, NOT RECOMMENDED at least one person corrupted their kernel)
+* (https://www.exploitee.rs/index.php/Wink_Hub)
