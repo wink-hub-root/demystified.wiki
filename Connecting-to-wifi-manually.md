@@ -2,7 +2,7 @@
 
 Edit /database/wpa_supplicant (and create it if it doesn't exist).
 
-Change it to the following:
+Change it to the following (if your network uses a wpa key):
 ```
 ctrl_interface=/var/run/wpa_supplicant
 update_config=1
@@ -15,9 +15,11 @@ network={
 }
 ```
 
-Then run the following commands:
-```bash
-touch /database/oauth
-sync
-reboot
+Then edit /etc/init.d/S31platform and comment these lines:
 ```
+#       if [ ! -e /database/oauth ]; then
+#           rm /database/wpa_supplicant.conf
+#       fi
+```
+
+`sync` and `reboot`
