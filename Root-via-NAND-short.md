@@ -31,7 +31,7 @@ nand read ${loadaddr} app-kernel 0x00400000 && bootm ${loadaddr}
 
 Add the following to `/etc/hosts`:
 ```
-127.0.0.1       hub-api.winkapp.com
-127.0.0.1       hub-updates.winkapp.com
-127.0.0.1       wink-hub-images.s3.amazonaws.com
+127.0.0.1        hub-api.winkapp.com
+127.0.0.1        hub-updates.winkapp.com
+127.0.0.1        wink-hub-images.s3.amazonaws.com
 ```
