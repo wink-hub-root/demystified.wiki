@@ -25,6 +25,7 @@ nand read ${loadaddr} app-kernel 0x00400000 && bootm ${loadaddr}
 ## Enabling ssh
 * Run `touch /database/ENABLE_SSH`
 * Edit `/etc/default/dropbear` and change `DROPBEAR_ARGS=-sg` to `DROPBEAR_ARGS=`
+* Run `sync`
 * Start ssh with `/etc/init.d/S50dropbear restart`
 
 ## Disabling automatic updates and cloud API
@@ -35,3 +36,5 @@ Add the following to `/etc/hosts`:
 127.0.0.1        hub-updates.winkapp.com
 127.0.0.1        wink-hub-images.s3.amazonaws.com
 ```
+
+Run `sync`
