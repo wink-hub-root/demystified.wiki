@@ -23,7 +23,7 @@ nand read ${loadaddr} app-kernel 0x00400000 && bootm ${loadaddr}
 * Reboot your wink, a login prompt should come up automatically
 
 ## Enabling ssh
-* Run `touch /database/ENABLE_SSH`
+* Run `touch /database/ENABLE_SSH` and `touch /database_default/ENABLE_SSH`
 * Edit `/etc/default/dropbear` and change `DROPBEAR_ARGS=-sg` to `DROPBEAR_ARGS=`
 * Run `sync`
 * Start ssh with `/etc/init.d/S50dropbear restart`
