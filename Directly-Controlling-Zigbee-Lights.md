@@ -7,3 +7,5 @@
 [EmberZNet Web API](http://www.sicute.com/_a/blog/a23315662~/group__message.htm#gabb9c5869b1697125597090a1dab95441)
 
 [Project Using Ember Library](https://github.com/feiranchen/emb)
+
+[EZSP UART Protocol](https://www.silabs.com/Support%20Documents/TechnicalDocs/UG101.pdf)
