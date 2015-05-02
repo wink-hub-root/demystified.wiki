@@ -18,13 +18,54 @@ On another instance of ssh:
 
 Unlike the Ember serial protocol, the unix socket API does not seem to be documented. Other then the command identifiers it is pretty straightforward. 
 
-| MsgType | Seq | Cmd | MsgLen | Payload | NetAddr | LongAddr | Src Enpt | Dest Enpt | GroupID? | EOM |
-|---------|-----|-----|--------|---------|---------|----------|-----------|----------|----------|-----|
-| 43 | 01 | 04 00 | 0f | 01 | de df | 7c e5 24 00 00 0b 6a f0 | 01 | 01 | 00 | 00 |
-| (C)ommand | | On/off | 15 bytes | 1 (OFF) | | | | | | |
-| 43 | 02 | 0c 00 | 11 | ff 00 0f | de df | 7c e5 24 00 00 0b 6a f0 | 01 | 01 | 00 | 00 |
-| (C)ommand | | Goto Level | 17 bytes | ff (255 full brightness) 00 0f (fade over 15x0.1 seconds) | | | | | | |
+**Packet Structure**:
 
+| MsgType | Seq | Cmd | MsgLen | Payload |
+|---------|-----|-----|--------|---------|
+| 43 | XX | 04 00 | 0f | 01 de df 7c e5 24 00 00 0b 6a f0 01 01 00 00 |
+
+**MsgTypes**:
+* 43 (C)ommand
+* 52 (R)esponse / Acknowledge from ZigbeeHACord
+* 42 Re(S)ponse from Node
+
+**(Seq)uence**:
+This variable is sent monotonically increasing with each new command, however it is not strict. One can choose a sequence number that was previously used, this is primarily for correlating command and responses.
+
+**MsgLen**:
+The number of bytes in the payload
+
+**Commands**:
+
+| Command | Payload Description |
+|---------|---------------------|
+| Cmd # | Example Payload |
+
+| On/off | Val (01 == OFF) | NetAddr | LongAddr | SrcEnpt | DestEnpt | GroupId? |
+|--------|----------|---------|----------|---------|----------|----------|
+| 04 00 | 01 | de df |7c e5 24 00 00 0b 6a f0 |	01 | 01 | 00 00 |
+
+| Fade to Level | New Level (255 = MAX) | Transition Time (0.1s increments)| NetAddr | LongAddr | SrcEnpt | DestEnpt | GroupId? |
+|---------------|-----------------------|----------------------------------|----------|---------|---------|----------|----------|
+| 0c 00 | ff | 00 0f | de df | 7c e5 24 00 00 0b 6a f0 | 01 | 01 | 00 00 |
+
+| Permit Joining | for N Seconds | ? |
+|----------------|---------------|---|
+| 01 00 | 3c | 01 |
+
+| Req Node Descr | NetAddr |
+|----------------|---------|
+| 13 00 | 6c 83 |
+
+| Req Active Enpts | NetAddr |
+|------------------|---------|
+| 05 00 | 6c 83 |
+
+**Responses**:
+
+| (R) Ack | No payload |
+|---------|------------|
+| 00 00 | |
 
 ## See other
 
