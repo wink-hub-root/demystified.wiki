@@ -37,6 +37,38 @@ The number of bytes in the payload
 
 **Commands**:
 
+| Cmd # | Command |
+|-------|---------|
+| 00 00 | Network form |
+| 01 00 | Permit joining |
+| 02 00 | Network join |
+| 03 00 | Network leave |
+| 04 00 | On/off |
+| 05 00 | Active Endpoint Request |
+| 06 00 | Simple Descriptor Request |
+| 07 00 | ZDO Bind Request |
+| 08 00 | Network find unused |
+| 09 00 | Network form unused? |
+| 0a 00 | Remove Device |
+| 0b 00 | Refresh node index table? |
+| 0c 00 | Fade to Level |
+| 0d 00 | ZCL Setup On/Off Reports |
+| 0e 00 | ZCL Setup Generic Reports |
+| 0f 00 | Remove Address Table Entry? |
+| 10 00 | Write Attribute |
+| 11 00 | Read Attributes |
+| 12 00 | Setpoint Raise Lower |
+| 13 00 | Node Descriptor Request |
+| 14 00 | Group Add Node |
+| 15 00 | Group Del Node |
+| 16 00 | Group Node View |
+| 17 00 | Group Node Membership |
+| 18 00 | Group Node RemoveAll |
+| 19 00 | Group Add Node Identifying |
+| 1a 00 + | Invalid |
+
+
+
 | Command | Payload Description |
 |---------|---------------------|
 | Cmd # | Example Payload |
@@ -56,6 +88,10 @@ The number of bytes in the payload
 | Req Node Descr | NetAddr |
 |----------------|---------|
 | 13 00 | 6c 83 |
+
+| Read Attribute(s) | NetAddr | LongAddr | Enpt | Cluster | N attr | Attributes (2B each)|
+|-------------------|---------|----------|------|---------|--------|---------------------|
+| 11 00 | de df | 7c e5 24 00 00 0b 6a f0 | 01   | 00 00   | 01     | 00 05 |
 
 | Req Active Enpts | NetAddr |
 |------------------|---------|
