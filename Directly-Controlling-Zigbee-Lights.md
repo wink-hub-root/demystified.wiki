@@ -85,17 +85,25 @@ The number of bytes in the payload
 |----------------|---------------|---|
 | 01 00 | 3c | 01 |
 
-| Req Node Descr | NetAddr |
+| Request Node Description | NetAddr |
 |----------------|---------|
 | 13 00 | 6c 83 |
 
-| Read Attribute(s) | NetAddr | LongAddr | Enpt | Cluster | N attr | Attributes (2B each)|
+| Read Attribute(s) | NetAddr | LongAddr | Endpoint | Cluster | NumberOfAttr | Attributes (2B each)|
 |-------------------|---------|----------|------|---------|--------|---------------------|
 | 11 00 | de df | 7c e5 24 00 00 0b 6a f0 | 01   | 00 00   | 01     | 00 05 |
 
-| Req Active Enpts | NetAddr |
+| Request Active Endpoint | NetAddr |
 |------------------|---------|
 | 05 00 | 6c 83 |
+
+| Request Simple Description | NetAddr | Endpoint |
+|------------------|---------|---------|
+| 05 00 | 6c 83 | 01 |
+
+| Request ZDO Bind | NetAddr | LongAddr | Endpoint | Cluster ID | ? |
+|------------------|---------|---------|---------|---------|---------|
+| 07 00 | d9 93   | 7c e5 24 00 00 01 02 37 | 01   | 00 19      | 00 00 00 00 00 00 00 00 01
 
 **Responses**:
 
