@@ -2,6 +2,8 @@
 
 Credit: https://www.exploitee.rs/index.php/Wink_Hub
 
+**Note: Ensure that the Wink hub has fully booted at least once before proceeding**
+
 * Take apart the wink hub and solder in a header for the UART.
 * Connect the UART pins to a 3.3V Serial to USB adapter (I used a FDTI adapter).
 * Plug in the adapter to your computer and bring up a terminal.
