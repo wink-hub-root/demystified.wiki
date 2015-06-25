@@ -1,6 +1,6 @@
 **These instructions are intended if you never set up your hub through the wink app**
 
-Edit /database/wpa_supplicant (and create it if it doesn't exist).
+Edit /database/wpa_supplicant.conf (and create it if it doesn't exist).
 
 Change it to the following (if your network uses a wpa key):
 ```
