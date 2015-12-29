@@ -10,4 +10,4 @@ Writing a new init script to execute first zwavetest to bootstrap the radio and 
 
 The completed init script can be found here [socat init script](https://github.com/wink-hub-root/demystified/blob/master/socat/socat).
 
-We also must modify the default monit configuration and remove aprond from startup, edit /etc/monitrc comment out all lines  with the exception of set daemon. An example can be found here of my monitrc config 
+We also must modify the default monit configuration and remove aprond from startup, edit /etc/monitrc comment out all lines  with the exception of set daemon. An example can be found here of my monitrc config: [monitrc](https://github.com/wink-hub-root/demystified/blob/master/socat/monitrc).
