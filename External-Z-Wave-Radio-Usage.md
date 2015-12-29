@@ -11,3 +11,9 @@ Writing a new init script to execute first zwavetest to bootstrap the radio and 
 The completed init script can be found here [socat init script](https://github.com/wink-hub-root/demystified/blob/master/socat/socat).
 
 We also must modify the default monit configuration and remove aprond from startup, edit /etc/monitrc comment out all lines  with the exception of set daemon. An example can be found here of my monitrc config: [monitrc](https://github.com/wink-hub-root/demystified/blob/master/socat/monitrc).
+
+Lastly we must connect the new host to this serial IP link. Using OpenHab as an example, launch socat as the same user that OpenHab launches and create a pty link in a folder said user has read/write permissions.
+`/usr/bin/socat pty,link=/var/lib/openhab/dev/Zwave,waitslave tcp:WinkHub-IP:54321`
+Modify the openhab startup script to add the below argument to JAVA_ARGS_DEFAULT so that the Java framework will be able to access the symbolic link pty interface. `-Dgnu.io.rxtx.SerialPorts=/var/lib/openhab/dev/Zwave` ([OpenHab and serial device symlinks](https://github.com/openhab/openhab/wiki/symlinks)
+
+The OpenHab Z-Wave binding will now have full access to the WinkHub radio, expect that the radio will be identified as Sigma Designs UZB and also that it will not complete init in OpenHab due to a unrecognized specific device class 0x07 (Bridge Device), it will still function. It would also be a good idea to complete reset the radio at this point and start a new Z-Wave network from scratch using either Habmin or perhaps Open-Zwave-Control-Panel.
