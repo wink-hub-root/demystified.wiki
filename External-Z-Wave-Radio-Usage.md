@@ -1,0 +1,1 @@
+It is possible to cross-compile socat (http://www.dest-unreach.org/socat/) and pipe the raw serial link over IP to another host. Using this method we can communicate directly with the ZM5202 SOC on the WinkHub with other tools like OpenHab, Open Z-Wave Control Pannel, zensystools, etc.
