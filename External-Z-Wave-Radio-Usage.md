@@ -5,3 +5,5 @@ The WinkHub connects to the Z-Wave SOC on /dev/ttySP1. Using a combination of /u
 Writing a new init script to execute first zwavetest to bootstrap the radio and then socat we can then open up a TCP port by which any other host can connect and utilize the radio as if it were a local serial link.
 
 `/usr/sbin/socat -d -d -lm tcp-l:54321,reuseaddr,fork file:/dev/ttySP1,nonblock,raw,echo=0,b115200,icanon=0,parenb=0,cstopb=0,cs8,waitlock=/var/lock/ttySP1 </dev/null &`
+
+The completed init script can be found here
